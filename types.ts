@@ -1,0 +1,8 @@
+
+export enum AppState {
+  IDLE = 'IDLE',
+  RECORDING = 'RECORDING',
+  TRANSCRIBING = 'TRANSCRIBING',
+  DONE = 'DONE',
+  ERROR = 'ERROR'
+}

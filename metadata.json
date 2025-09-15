@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Audio Transcriber",
+  "description": "A mobile-first web application to record voice notes or meetings and transcribe them with timestamps using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
